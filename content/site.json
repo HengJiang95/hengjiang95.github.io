@@ -149,8 +149,8 @@
   },
   "projects": [
     {
-      "repository": "MEMDL-Net",
-      "name": "MEMDL-Net",
+      "repository": "MEMDLNet",
+      "name": "MEMDLNet",
       "topic": "pet",
       "group": "medical",
       "description": {
